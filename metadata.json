@@ -1,0 +1,9 @@
+{
+  "name": "Copy of Seliyaa Hotel Redesign",
+  "description": "A luxury hotel website redesign featuring immersive GSAP animations, desert-themed aesthetics, and a premium booking experience for the Sahara's hidden oasis.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
